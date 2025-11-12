@@ -1,0 +1,6 @@
+Hi {{ employee.name }},
+
+You're invited to this month's birthday and work anniversary celebration! Please confirm here:
+{{ rsvp_url }}
+
+We look forward to celebrating with you.

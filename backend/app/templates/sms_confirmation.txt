@@ -1,0 +1,6 @@
+✅ Thanks {{ employee.name }}!
+Your RSVP is recorded as {% if attending %}ATTENDING{% else %}NOT ATTENDING{% endif %}.
+📅 {{ celebration_at.strftime("%B %d") }} at {{ celebration_at.strftime("%I:%M %p") }}
+📍 {{ venue or "Venue TBA" }}
+Meal preference: {{ meal_preference or "Not specified" }}
+Need to update? {{ rsvp_url }}

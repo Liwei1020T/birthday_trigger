@@ -1,0 +1,19 @@
+Hi {{ employee.name }},
+
+Thanks for letting us know about the monthly celebration!
+
+- Status: {% if attending %}Attending{% else %}Not attending{% endif %}
+- Date: {{ celebration_at.strftime("%A, %B %d @ %I:%M %p") }}
+- Venue: {{ venue or "Venue TBA" }}
+- Meal preference: {{ meal_preference or "Not specified" }}
+
+{% if agenda -%}
+Agenda:
+{{ agenda }}
+
+{%- endif %}
+You can update your response anytime before the cutoff using this link:
+{{ rsvp_url }}
+
+See you soon,
+Celebrations Team

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>RSVP Confirmation</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f8fafc;
+        color: #0f172a;
+        padding: 24px;
+      }
+      .card {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 24px;
+        margin: 0 auto;
+        max-width: 520px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      }
+      .cta {
+        display: inline-block;
+        margin-top: 16px;
+        padding: 12px 24px;
+        border-radius: 999px;
+        background-color: #2563eb;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .meta {
+        margin: 12px 0;
+        padding: 12px 16px;
+        background: #f1f5f9;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>Thanks, {{ employee.name }}!</h2>
+      <p>Your RSVP is recorded as <strong>{% if attending %}Attending{% else %}Not attending{% endif %}</strong>.</p>
+
+      <div class="meta">
+        <p><strong>Date:</strong> {{ celebration_at.strftime("%A, %B %d @ %I:%M %p") }}</p>
+        <p><strong>Venue:</strong> {{ venue or "Venue TBA" }}</p>
+        <p><strong>Meal preference:</strong> {{ meal_preference or "Not specified" }}</p>
+      </div>
+
+      {% if agenda %}
+      <p><strong>Agenda:</strong> {{ agenda }}</p>
+      {% endif %}
+
+      <p>You can update your response before the cutoff using the button below.</p>
+      <p>
+        <a class="cta" href="{{ rsvp_url }}">Update RSVP</a>
+      </p>
+    </div>
+  </body>
+</html>

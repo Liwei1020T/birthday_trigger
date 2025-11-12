@@ -1,0 +1,13 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.4.0
+pydantic-settings>=2.0.3
+itsdangerous>=2.1.2
+apscheduler>=3.10.4
+aiosmtplib>=2.0.1
+Jinja2>=3.1.2
+twilio>=9.0.0
+python-multipart>=0.0.6
+sqlalchemy>=2.0.22
+psycopg[binary]>=3.2
+alembic>=1.13.0

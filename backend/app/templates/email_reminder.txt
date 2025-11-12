@@ -1,0 +1,6 @@
+Hi {{ employee.name }},
+
+Reminder: please RSVP for this month's celebration:
+{{ rsvp_url }}
+
+Thank you!

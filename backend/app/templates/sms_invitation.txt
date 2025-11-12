@@ -1,0 +1,1 @@
+Hi {{ employee.name }}, celebrate with us! RSVP now: {{ rsvp_url }}
